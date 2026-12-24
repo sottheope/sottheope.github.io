@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂中文MV_高清MV在线观看_天堂中文MV歌曲合集</title>
+<meta name="description" content="天堂中文MV提供高清MV在线观看、流行歌曲MV合集、新歌首发与经典MV回顾，界面清爽无广告干扰，支持手机与电脑流畅播放。">
+<meta name="keywords" content="天堂中文MV,高清MV在线观看,中文MV合集,新歌MV,经典MV">
+<meta name="author" content="天堂中文MV">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.tiantangmv.example/">
+<meta property="og:title" content="天堂中文MV_高清MV在线观看_天堂中文MV歌曲合集">
+<meta property="og:description" content="天堂中文MV提供高清MV在线观看、流行歌曲MV合集、新歌首发与经典MV回顾。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1b2a5b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b2a5b;
+  --brand-2:#2f4aa8;
+  --accent:#ff6a4d;
+  --accent-2:#ffb020;
+  --ink:#111827;
+  --ink-2:#374151;
+  --muted:#6b7280;
+  --line:#e5e7eb;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,42,91,.08);
+  --shadow-lg:0 18px 44px rgba(27,42,91,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,42,91,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;color:#fff;letter-spacing:.5px;
+  text-decoration:none;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;font-size:1.05rem;color:#1b2a5b;font-weight:900;
+  box-shadow:0 6px 16px rgba(255,106,77,.4);
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12)}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:#e6ecff;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.main-nav a.active{background:var(--accent);color:#fff}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.4rem;position:relative}
+.search-input{
+  width:12rem;max-width:46vw;border:none;border-radius:10px;padding:.5rem .8rem;font-size:.92rem;
+  background:rgba(255,255,255,.14);color:#fff;transition:background .2s,width .25s;
+}
+.search-input::placeholder{color:#c8d3f2}
+.search-input:focus{background:#fff;color:var(--ink);outline:none;width:15rem}
+.search-btn{
+  border:none;border-radius:10px;padding:.5rem .9rem;cursor:pointer;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#12203f;font-weight:700;font-size:.92rem;
+}
+.search-btn:hover{filter:brightness(1.06)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#101a3c 0%,#1b2a5b 45%,#2f4aa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 80% at 85% 15%,rgba(255,106,77,.35),transparent 60%),
+             radial-gradient(50% 70% at 10% 90%,rgba(255,176,32,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3.2rem 0}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:.3rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{color:#d8e0f8;font-size:1.02rem;margin:0 0 1.4rem;max-width:34rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:2px;
+  background:rgba(255,255,255,.14);padding:.3rem .8rem;border-radius:99px;color:#ffe6d9;text-transform:uppercase;
+}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  border:none;cursor:pointer;border-radius:12px;padding:.7rem 1.25rem;font-size:.98rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#12203f;box-shadow:0 10px 26px rgba(255,106,77,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(255,106,77,.44);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b9c6ea}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-art .play-badge{
+  position:absolute;inset:0;display:grid;place-items:center;
+}
+.play-badge span{
+  width:4.6rem;height:4.6rem;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.9);color:var(--brand);font-size:1.5rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .25s;
+}
+.hero-art:hover .play-badge span{transform:scale(1.08)}
+
+/* Section */
+.section{padding:3.4rem 0}
+.section-alt{background:#fff}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand);letter-spacing:.5px}
+.section-head p{margin:0;color:var(--muted);max-width:46rem}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:800;text-transform:uppercase}
+
+/* Tabs + filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,42,91,.22)}
+
+/* MV grid */
+.mv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.mv-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.mv-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.mv-thumb{position:relative;overflow:hidden;background:#0f1730}
+.mv-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s}
+.mv-card:hover .mv-thumb img{transform:scale(1.07)}
+.mv-duration{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(10,16,36,.82);color:#fff;
+  font-size:.78rem;padding:.1rem .5rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.mv-tag{
+  position:absolute;left:.6rem;top:.6rem;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#14203c;font-size:.75rem;font-weight:800;padding:.12rem .6rem;border-radius:8px;
+}
+.mv-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.mv-body h3{margin:0;font-size:1.06rem;color:var(--ink);line-height:1.5}
+.mv-meta{font-size:.84rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.mv-desc{margin:0;font-size:.9rem;color:var(--ink-2)}
+.mv-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f4f7ff}
+.icon-btn.liked{background:#ffece8;border-color:var(--accent);color:#c33a1e}
+.icon-btn.saved{background:#eef4ff;border-color:var(--brand-2);color:var(--brand-2)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* About / intro */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose h3{margin:1.4rem 0 .6rem;color:var(--brand);font-size:1.15rem}
+.figure-card{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.figure-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.figcap{font-size:.85rem;color:var(--muted);padding:.7rem .2rem 0;margin:0}
+
+/* Feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#eef3ff,#e6ecff);color:var(--brand-2);font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem}
+.feature p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* Charts */
+.chart-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.chart-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.chart-item:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:#cfd8f5}
+.rank{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;font-weight:800;
+  background:#eef3ff;color:var(--brand-2);flex:0 0 auto;
+}
+.chart-item:nth-child(1) .rank{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#14203c}
+.chart-item:nth-child(2) .rank{background:#e6ecff;color:var(--brand)}
+.chart-item:nth-child(3) .rank{background:#fff0e2;color:#b5651d}
+.chart-info{flex:1;min-width:0}
+.chart-info strong{display:block;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chart-info span{font-size:.82rem;color:var(--muted)}
+.chart-heat{font-size:.82rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-card{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.news-card:hover{border-left-color:var(--accent);transform:translateY(-3px)}
+.news-card time{font-size:.8rem;color:var(--muted);letter-spacing:.5px}
+.news-card h3{margin:.35rem 0 .45rem;font-size:1.02rem}
+.news-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#1b2a5b,#2f4aa8);color:#fff;border-radius:22px;
+  padding:2.2rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,176,32,.35),transparent 70%)}
+.cta-band h2{margin:0 0 .4rem;font-size:1.5rem;position:relative;z-index:2}
+.cta-band p{margin:0;color:#ccd7f7;position:relative;z-index:2;max-width:40rem}
+.cta-band .btn{position:relative;z-index:2}
+
+/* Footer */
+.site-footer{background:#0e1730;color:#c3cde8;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-grid a{color:#c3cde8;font-size:.9rem}
+.footer-grid a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#9fb0d6;margin:0 0 .8rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8d9dc2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast + modal + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#111827;color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,16,36,.6);display:none;place-items:center;padding:1.2rem;z-index:130;
+  backdrop-filter:blur(3px);
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn-ghost{color:var(--ink-2);border:1px solid var(--line);background:#fff}
+.modal textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;padding:.7rem;font:inherit;resize:vertical}
+.modal textarea:focus{outline:none;border-color:var(--brand-2)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(27,42,91,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .mv-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .two-col{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;background:rgba(14,23,48,.98);
+    border-radius:12px;padding:.5rem;margin-top:.6rem;
+  }
+  .main-nav.open{display:flex}
+  .search-wrap{width:100%;margin-left:0;order:3;margin-top:.5rem}
+  .search-input{width:100%;max-width:100%}
+  .search-input:focus{width:100%}
+  .news-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta-band{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .mv-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+  .hero h1{font-size:1.6rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天堂中文MV",
+  "url":"https://www.tiantangmv.example/",
+  "description":"天堂中文MV提供高清MV在线观看、流行歌曲MV合集、新歌首发与经典MV回顾。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"天堂中文MV",
+    "logo":"https://www.tiantangmv.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tiantangmv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"天堂中文MV的画质如何？","acceptedAnswer":{"@type":"Answer","text":"天堂中文MV收录的MV以1080P为主，部分热门新歌提供更高清晰度版本，支持自适应码率，手机与电脑端都能流畅播放。"}},
+    {"@type":"Question","name":"观看中文MV需要安装插件吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。天堂中文MV采用HTML5播放技术，打开页面即可在线观看，无需下载额外插件。"}},
+    {"@type":"Question","name":"如何找到喜欢的中文MV歌曲？","acceptedAnswer":{"@type":"Answer","text":"可以使用页面顶部的搜索框输入歌名或歌手名，也可以通过分类标签筛选新歌首发、经典回顾与热播榜等栏目。"}},
+    {"@type":"Question","name":"天堂中文MV适合在手机上看吗？","acceptedAnswer":{"@type":"Answer","text":"页面采用移动端优先的响应式布局，手机横屏或竖屏都能获得完整的浏览与播放体验。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="天堂中文MV 首页">
+      <span class="logo-mark" aria-hidden="true">M</span>天堂中文MV
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="main-nav" id="mainNav">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#library">MV曲库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#charts">热播榜</a></li>
+        <li><a href="#news">MV资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索歌名 / 歌手" aria-label="搜索MV">
+      <button class="search-btn" id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">高清中文MV · 每日更新</span>
+        <h1>天堂中文MV，让每一帧画面都留在<em>记忆里</em></h1>
+        <p class="lead">天堂中文MV专注中文音乐录影带的收集与整理，涵盖流行新歌首发、经典MV回顾、Live现场与电影主题曲。清晰分层、轻量加载、跨端适配，打开页面就能沉浸在熟悉旋律与动人镜头之间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">▶ 进入MV曲库</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8,600+</strong><span>收录MV曲目</span></div>
+          <div><strong>1,240+</strong><span>歌手影像资料</span></div>
+          <div><strong>每日</strong><span>新歌首发更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=70" alt="天堂中文MV 高清中文音乐录影带播放画面示意" width="900" height="620" loading="eager">
+        <div class="play-badge" aria-hidden="true"><span>▶</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">MV Library</span>
+        <h2>天堂中文MV精选曲库</h2>
+        <p>按主题与年份整理的中文MV合集，支持标签筛选与关键词搜索。每一首MV都配有清晰的简介与画面说明，方便快速判断是否想看的作品。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="MV分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="new" role="tab" aria-selected="false">新歌首发</button>
+        <button class="chip" data-filter="classic" role="tab" aria-selected="false">经典回顾</button>
+        <button class="chip" data-filter="live" role="tab" aria-selected="false">Live现场</button>
+        <button class="chip" data-filter="ost" role="tab" aria-selected="false">影视主题</button>
+      </div>
+      <div class="mv-grid" id="mvGrid">
+        <article class="mv-card" data-cat="new" data-title="城市夜航 林知夏 天堂中文MV">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV 城市夜航歌曲MV中的夜间街景镜头" width="800" height="450" loading="lazy">
+            <span class="mv-tag">新歌首发</span>
+            <span class="mv-duration">04:12</span>
+          </div>
+          <div class="mv-body">
+            <h3>城市夜航 · 林知夏</h3>
+            <div class="mv-meta"><span>流行</span><span>2026</span><span>1080P</span></div>
+            <p class="mv-desc">一首献给晚归人的都市情歌，MV以长镜头穿行霓虹街角，营造温柔而疏离的夜色氛围。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-count">328</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="classic" data-title="旧时光 华语经典 天堂中文MV">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV 旧时光经典歌曲MV中的舞台灯光画面" width="800" height="450" loading="lazy">
+            <span class="mv-tag">经典回顾</span>
+            <span class="mv-duration">05:03</span>
+          </div>
+          <div class="mv-body">
+            <h3>旧时光 · 华语经典重制</h3>
+            <div class="mv-meta"><span>抒情</span><span>2004 / 2026重制</span><span>1080P</span></div>
+            <p class="mv-desc">在保留原始磁带质感的基础上重新调色，还原千禧年代华语抒情MV的黄金色调与舞台光影。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-count">1564</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="live" data-title="夏夜现场音乐会 天堂中文MV">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV Live现场音乐会舞台与乐队演出画面" width="800" height="450" loading="lazy">
+            <span class="mv-tag">Live现场</span>
+            <span class="mv-duration">06:28</span>
+          </div>
+          <div class="mv-body">
+            <h3>夏夜现场音乐会</h3>
+            <div class="mv-meta"><span>摇滚</span><span>2026</span><span>多机位</span></div>
+            <p class="mv-desc">七机位实拍户外音乐节，收录全场大合唱的完整段落，鼓点与弦乐层次清晰可辨。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-count">742</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="ost" data-title="长河月影 影视主题曲 天堂中文MV">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV 影视主题曲长河月影中的孤独人物剪影" width="800" height="450" loading="lazy">
+            <span class="mv-tag">影视主题</span>
+            <span class="mv-duration">04:46</span>
+          </div>
+          <div class="mv-body">
+            <h3>长河月影 · 影视主题曲</h3>
+            <div class="mv-meta"><span>国风</span><span>2026</span><span>1080P</span></div>
+            <p class="mv-desc">古装剧情感主题曲配套MV，水面倒影与月色长镜头交叉剪辑，与中国风编曲情绪同步推进。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-count">986</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="new" data-title="海盐汽水 新人女团 天堂中文MV">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV 海盐汽水女团MV中的海边青春画面" width="800" height="450" loading="lazy">
+            <span class="mv-tag">新歌首发</span>
+            <span class="mv-duration">03:37</span>
+          </div>
+          <div class="mv-body">
+            <h3>海盐汽水 · 新人女团</h3>
+            <div class="mv-meta"><span>流行</span><span>2026</span><span>4K</span></div>
+            <p class="mv-desc">海边公路与复古滤镜搭配元气编舞，是天堂中文MV本季点击增长最快的青春系作品之一。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-count">2210</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="classic" data-title="老磁带 A面 天堂中文MV">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV 老磁带A面怀旧主题MV的磁带特写画面" width="800" height="450" loading="lazy">
+            <span class="mv-tag">经典回顾</span>
+            <span class="mv-duration">04:58</span>
+          </div>
+          <div class="mv-body">
+            <h3>老磁带 · A面</h3>
+            <div class="mv-meta"><span>民谣</span><span>1998 / 2026修复</span><span>1080P</span></div>
+            <p class="mv-desc">以磁带机转动特写开场的怀旧民谣MV，低饱和色调与胶片颗粒让整支画面带有时间沉淀感。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" type="button">♥ <span class="like-count">1102</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide">
+    <div class="container two-col">
+      <div class="prose">
+        <span class="kicker">Watch Guide</span>
+        <h2>天堂中文MV观看指南</h2>
+        <p>很多人把MV当作单纯的点缀，其实一支好的中文MV往往承担着歌曲的第二重叙事。天堂中文MV将影像资料按照曲风、年份与拍摄形态进行整理，帮助观众在最短时间内找到想看的内容，也让每一首歌背后的故事被完整地看见。</p>
+        <h3>搜索与筛选</h3>
+        <p>顶部的搜索框支持歌名与歌手名模糊匹配，输入关键词后列表会即时反馈结果；分类标签则用于在“新歌首发”“经典回顾”“Live现场”“影视主题”之间快速切换。两者可以叠加使用，先缩小范围再精挑细选。</p>
+        <h3>画质与播放</h3>
+        <p>天堂中文MV收录的曲目以1080P为主，热门新歌会同步上线更高清晰度版本。播放器采用自适应码率，网络波动时会自动降低缓冲压力，保证画面连贯；页面不加载多余脚本，移动端打开速度更轻快。</p>
+        <h3>收藏与回顾</h3>
+        <p>看到喜欢的作品可以点击收藏，按钮状态会立即切换为已收藏，方便下次回到页面时快速定位。点赞数据同样会实时更新，帮助你了解近期哪些中文MV正在被更多人反复观看。</p>
+        <div class="mv-actions">
+          <button class="icon-btn copy-btn" type="button" data-link="https://www.tiantangmv.example/#library">⧉ 复制本页链接</button>
+          <button class="icon-btn report-btn" type="button">⚑ 内容反馈</button>
+        </div>
+      </div>
+      <div>
+        <div class="figure-card">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=70" alt="天堂中文MV 观看指南配图：音乐现场观众与灯光" width="800" height="600" loading="lazy">
+        </div>
+        <p class="figcap">天堂中文MV以现场与影像结合的方式整理中文音乐作品，图为音乐现场观众与灯光氛围示意。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Us</span>
+        <h2>为什么选择天堂中文MV</h2>
+        <p>从曲库整理到播放体验，天堂中文MV始终围绕“看得清、找得到、看得舒服”三件事打磨。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>高清画质</h3>
+          <p>主流曲目统一提供1080P，热门新歌上线更高码率版本，细节与色彩层次更完整。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>轻量加载</h3>
+          <p>图片懒加载与首屏优化并行，弱网环境也能较快进入播放页面，减少等待时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>分类清晰</h3>
+          <p>新歌、经典、现场、影视四线并行，配合标签筛选，几秒内即可锁定想看的MV。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>跨端适配</h3>
+          <p>手机、平板与桌面端统一体验，横竖屏切换时排版自动重排，阅读与观看都不费力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="charts">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Charts</span>
+        <h2>天堂中文MV热播榜</h2>
+        <p>榜单依据页面浏览、完播率与收藏数量综合排序，每周更新一次，呈现近期最受欢迎的中文MV作品。</p>
+      </div>
+      <ol class="chart-list">
+        <li class="chart-item">
+          <span class="rank">1</span>
+          <div class="chart-info"><strong>海盐汽水 · 新人女团</strong><span>青春流行 · 4K · 03:37</span></div>
+          <span class="chart-heat">热度 98.6</span>
+        </li>
+        <li class="chart-item">
+          <span class="rank">2</span>
+          <div class="chart-info"><strong>城市夜航 · 林知夏</strong><span>都市抒情 · 1080P · 04:12</span></div>
+          <span class="chart-heat">热度 95.2</span>
+        </li>
+        <li class="chart-item">
+          <span class="rank">3</span>
+          <div class="chart-info"><strong>长河月影 · 影视主题曲</strong><span>国风 · 1080P · 04:46</span></div>
+          <span class="chart-heat">热度 92.8</span>
+        </li>
+        <li class="chart-item">
+          <span class="rank">4</span>
+          <div class="chart-info"><strong>旧时光 · 华语经典重制</strong><span>怀旧抒情 · 1080P · 05:03</span></div>
+          <span class="chart-heat">热度 90.4</span>
+        </li>
+        <li class="chart-item">
+          <span class="rank">5</span>
+          <div class="chart-info"><strong>夏夜现场音乐会</strong><span>摇滚现场 · 多机位 · 06:28</span></div>
+          <span class="chart-heat">热度 88.1</span>
+        </li>
+        <li class="chart-item">
+          <span class="rank">6</span>
+          <div class="chart-info"><strong>老磁带 · A面</strong><span>民谣 · 1080P · 04:58</span></div>
+          <span class="chart-heat">热度 85.7</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>MV资讯与幕后解析</h2>
+        <p>关于中文MV拍摄、修复与上线动态的短消息，帮助观众了解画面背后的制作思路。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>冬季新歌MV集中上线，暖色调成主流</h3>
+          <p>本月上线的多支中文MV不约而同选择了暖光与室内场景，拍摄团队表示，冬季曲目更需要依靠色调传递情绪温度。天堂中文MV已同步完成画质校验与简介更新。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>经典MV修复计划：还原唱片时代的颗粒感</h3>
+          <p>修复组保留了原始胶片的颗粒与轻微划痕，只在色彩与噪点上做谨慎处理，避免过度锐化导致画面失真。首批修复作品已进入天堂中文MV经典回顾栏目。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>户外音乐节多机位MV的剪辑节奏</h3>
+          <p>七机位素材的处理难点在于节奏统一。剪辑师以鼓点作为切换锚点，让舞台全景与观众特写交替出现，既保留现场感，也让歌词清晰可读。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>影视主题曲MV为何偏爱长镜头</h3>
+          <p>长镜头能够延缓叙事节奏，与影视剧的情感基调更贴合。近期多支主题曲MV采用水面倒影与空镜交叉，让音乐情绪与剧中画面自然衔接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>天堂中文MV常见问答</h2>
+        <p>关于画质、播放与检索的常见疑问，点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">天堂中文MV的画质如何？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>天堂中文MV收录的MV以1080P为主，部分热门新歌提供更高清晰度版本，并支持自适应码率，手机与电脑端都能流畅播放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">观看中文MV需要安装插件吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不需要。天堂中文MV采用HTML5播放技术，打开页面即可在线观看，无需下载额外插件，也不会有弹窗干扰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何找到喜欢的中文MV歌曲？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以使用页面顶部的搜索框输入歌名或歌手名，也可以通过分类标签筛选新歌首发、经典回顾与热播榜等栏目，两种方式可以配合使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">天堂中文MV适合在手机上看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，手机横屏或竖屏都能获得完整的浏览与播放体验，导航在窄屏下会自动折叠为菜单按钮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏与点赞的数据会保存吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点赞会在点击后立即更新数字并改变按钮颜色，收藏状态同样即时切换。若更换设备或清理浏览器缓存，状态可能重置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把喜欢的MV留在手边</h2>
+          <p>天堂中文MV持续更新中文歌曲影像资料，欢迎把你认为值得被更多人看到的中文MV推荐给我们，一起完善这份影像清单。</p>
+        </div>
+        <button class="btn btn-primary submit-btn" type="button">♪ 提交MV推荐</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>天堂中文MV</h3>
+        <p>天堂中文MV是一个以中文音乐录影带为核心的在线观看与资料整理站点，涵盖新歌首发、经典回顾、现场实录与影视主题曲。</p>
+        <p>页面采用响应式设计，移动端优先呈现，力求让每一次观看都清爽顺畅。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#library">MV曲库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#charts">热播榜</a></li>
+          <li><a href="#news">MV资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#library">新歌首发MV</a></li>
+          <li><a href="#library">经典中文MV</a></li>
+          <li><a href="#library">Live现场MV</a></li>
+          <li><a href="#library">影视主题曲MV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>搜索支持歌名与歌手</li>
+          <li>标签可叠加筛选</li>
+          <li>收藏状态即时切换</li>
+          <li>移动端导航可折叠</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂中文MV · 关注中文MV影像与音乐现场</span>
+      <span>本页内容为示例展示，用于说明天堂中文MV的栏目与功能。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalDesc">如果你发现某支MV的画面、简介或分类有误，欢迎告诉我们，我们会尽快核对。</p>
+    <textarea id="modalInput" placeholder="请简要描述问题，例如：某MV画质异常、分类有误……" aria-label="反馈内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalConfirm" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.mv-card'));
+  var grid = document.getElementById('mvGrid');
+  var currentFilter = 'all';
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = null;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        grid.appendChild(emptyTip);
+      }
+      emptyTip.textContent = '没有找到匹配的MV，换个关键词或切换分类试试。';
+      emptyTip.style.display = '';
+    } else if(emptyTip){
+      emptyTip.style.display = 'none';
+    }
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var n = applyFilter();
+    showToast(n > 0 ? ('找到 ' + n + ' 支相关MV') : '未找到匹配的MV，请更换关键词');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+
+  /* Like & save */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.like-count');
+      var val = parseInt(num.textContent, 10);
+      if(likeBtn.classList.toggle('liked')){
+        num.textContent = val + 1;
+        showToast('已点赞这支MV');
+      } else {
+        num.textContent = val - 1;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* Copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制'); } catch(err){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!wasOpen) item.classList.add('open');
+    });
+  });
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  function openModal(title, desc, placeholder){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalInput.placeholder = placeholder;
+    modal.classList.add('show');
+    setTimeout(function(){ modalInput.focus(); }, 50);
+  }
+  document.querySelector('.report-btn').addEventListener('click', function(){
+    openModal('内容反馈', '如果你发现某支MV的画面、简介或分类有误，欢迎告诉我们，我们会尽快核对。', '请简要描述问题，例如：某MV画质异常、分类有误……');
+  });
+  document.querySelector('.submit-btn').addEventListener('click', function(){
+    openModal('提交MV推荐', '把你认为值得被更多人看到的中文MV告诉我们，审核通过后会加入天堂中文MV曲库。', '填写歌名、歌手与推荐理由……');
+  });
+  document.getElementById('modalCancel').addEventListener('click', function(){ modal.classList.remove('show'); });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    modal.classList.remove('show');
+    modalInput.value = '';
+    showToast('已收到，感谢你的反馈');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
